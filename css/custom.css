@@ -1,3 +1,23 @@
-body { background: #f7f8fb; }
-.card { border: 0; box-shadow: 0 .5rem 1.5rem rgb(0 0 0 / 8%); }
-.btn:focus-visible, .nav-link:focus-visible { outline: 3px solid #ffc107; outline-offset: 3px; }
+body {
+  min-height: 100vh;
+}
+
+.placeholder-box {
+  min-height: 240px;
+}
+
+.placeholder-image {
+  min-height: 320px;
+}
+
+.card-img-top {
+  height: 320px;
+  object-fit: cover;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  max-height: 680px;
+  object-fit: cover;
+}
