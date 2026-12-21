@@ -91,3 +91,9 @@ kr2-bootstrap-shop/
 
 - ФИО: Велиханов Ашурбег Мадрудинович
 - Группа: ЭФБО 17-25
+
+## Ссылки
+
+- Репозиторий: https://github.com/Apel5in41k/kr2-bootstrap-shop
+- GitHub Pages: https://apel5in41k.github.io/kr2-bootstrap-shop/
+
